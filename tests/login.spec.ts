@@ -12,4 +12,8 @@ test('User name, password', async ({ page }) => {
 
     let homePage = new HomePage(page);
     await homePage.validateCurrentCustomer("Jack Gomez")
+    await homePage.totalBalanceCheck("$350")
+    await homePage.availableCreditCheck("$17,800")
+    await homePage.amountDueToday("$180")
+
 })
